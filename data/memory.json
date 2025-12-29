@@ -1,0 +1,29 @@
+[
+  {
+    "id": "vm-001",
+    "type": "VendorMemory",
+    "vendor": "Supplier GmbH",
+    "pattern": "Leistungsdatum",
+    "action": "serviceDate",
+    "confidence": 0.7,
+    "createdAt": "2025-12-26T10:00:00Z",
+    "lastUpdated": "2025-12-26T10:00:00Z"
+  }, 
+  
+  {
+    "id": "cm-001",
+    "type": "CorrectionMemory",
+    "pattern": "VAT_INCLUDED",
+    "action": "RECOMPUTE_NET_AND_TAX",
+    "confidence": 0.65,
+    "createdAt": "2025-12-26T10:30:00Z",
+    "lastUpdated": "2025-12-26T10:30:00Z"
+  },
+
+  {
+  "pattern": "VAT_INCLUDED",
+  "confidence": 0.75
+}
+
+
+]
